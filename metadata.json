@@ -1,0 +1,6 @@
+{
+  "name": "Maritime Intelligence AI",
+  "description": "Enterprise maritime business intelligence platform integrating financial analytics, fleet management, cargo logistics, invoice workflows, BI reporting, and AI-assisted trend analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
